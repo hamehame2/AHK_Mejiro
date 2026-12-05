@@ -6,7 +6,7 @@ on:
 
 env:
   # The file for the GitHub Pages website
-  GUIDE_HTML: mejiro_practiceguide_html/mejiro_practice_vowel_right_hand_fixed_20261205.html
+  GUIDE_HTML: mejiro_practiceguide_html/mejiro_practice_abbreviation_staged_KA_20261205.html
 
 permissions: {}
 
